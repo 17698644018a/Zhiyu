@@ -1,0 +1,15 @@
+#memoryWarning{background:var(--flat);color:var(--gold);border-left:3px solid currentColor;padding:12px 14px;margin:12px 0;border-radius:8px}#memoryUsage{display:block;margin:5px 0}.pool{padding:22px;min-width:0}.pool h2{font-size:20px}.pool #poolCount{margin:5px 0;color:var(--accent)}
+.poolTools,#dropRoles,.poolButtons{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.poolTools{margin:17px 0 10px}.poolTools input[type=search]{flex:1;min-width:150px}
+.pool select{max-width:200px;flex:1;min-width:115px}.pool label{display:flex;gap:6px;align-items:center}
+.pool input[type=checkbox]{width:17px;height:17px;accent-color:#8674ef;cursor:pointer}
+#dropRoles{padding:8px 0 12px;border-bottom:1px solid var(--rim)}
+#dropRoles button{font-size:13px;border:1px dashed var(--rim);min-height:34px;overflow-wrap:anywhere}
+#dropRoles .over,#dropRoles button:hover,.pool .flat:hover{background:var(--lens)}
+#poolMsg{font-size:13px;color:var(--accent);margin:0 0 14px}
+.poolRow{display:grid;align-items:center;grid-template-columns:22px minmax(120px,1.4fr) minmax(90px,1fr) minmax(130px,1fr) auto;gap:12px;border-top:1px solid var(--rim);padding:14px 0;overflow-wrap:anywhere}
+.poolRow[draggable=true]{cursor:grab}.poolRow:hover{background:var(--flat)}
+.poolIdentity small{display:block;margin-top:4px}.poolStatus{font-size:13px}
+#accountPreview{max-height:36vh;overflow:auto;overflow-wrap:anywhere}#accountPreview li{padding:5px}
+@media(max-width:850px){.poolRow{grid-template-columns:22px 1fr 1fr}.poolStatus{grid-column:2}.pool{padding:15px}.poolButtons{justify-content:end}.poolTools{gap:6px}}
+@media(max-width:680px){.track.vertical button{font-size:12px;flex-direction:column;height:54px;gap:2px}.poolRow{gap:6px}.poolButtons button{padding-inline:7px}.actions #batchAdd{padding-inline:7px}}

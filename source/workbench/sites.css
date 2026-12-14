@@ -1,0 +1,34 @@
+.sdDesk{display:flex;flex-direction:column;gap:8px;height:var(--site-height,calc(100dvh - 164px));min-height:340px;padding:10px;container-type:inline-size;min-width:0}
+.sdDesk :is(button,select){height:32px;flex-shrink:0;padding:0 10px;background:var(--flat);border:1px solid var(--rim);border-radius:10px;font-size:13px;white-space:nowrap}
+.sdDesk button:hover,.sdOn,.sdEmpty button:last-child{background:rgba(128,139,255,.22);color:var(--accent)}
+.sdRow,.sdStrip,.sdChip,.sdTools,.sdGrid{display:flex;align-items:center;gap:6px;min-width:0}
+.sdRow,.sdStrip{overflow:auto;scrollbar-width:thin}
+.sdStrip{flex:1}
+.sdRow{flex:none}
+.sdTabs{display:flex;flex:1;gap:6px;overflow:auto;scrollbar-width:thin}
+.sdTab,.sdTab button:first-child{cursor:pointer}
+.sdTab.sdOn{border-color:var(--accent)}
+.sdTab [data-cmd=pin]{font-size:12px;color:var(--muted)}
+.sdTab [data-cmd=pin][title^="取消"]{color:var(--accent)}
+#sdEdit footer{display:flex;flex-wrap:wrap;gap:6px}
+#sdEdit #sdDel{color:#d86363}
+.sdRow select{width:clamp(100px,26%,200px);text-overflow:ellipsis}
+.sdRow button,.sdEmpty button{max-width:160px;overflow:hidden;text-overflow:ellipsis;display:block}
+.sdChip{flex:none;gap:0;border:1px solid var(--rim);border-radius:11px;cursor:grab}
+.sdChip button,.sdTools button{background:transparent;border:none;padding:0 7px}
+.sdChip button:first-child{cursor:grab}
+.sdGrid{flex:1;min-height:0;align-items:stretch;gap:9px}
+.sdGrid section{flex:1;min-width:0;min-height:0;border:1px solid var(--rim);border-radius:14px;background:var(--flat);display:flex;flex-direction:column;overflow:hidden}
+.sdTools{gap:1px;padding:4px;overflow:auto;scrollbar-width:thin;flex:none}
+.sdTools button{font-size:17px}
+.sdTools button[data-cmd=select]{font-size:12px;color:var(--accent)}
+.sdIdentity{flex:1;min-width:68px;padding-inline:5px;font-size:12px}
+.sdIdentity>*{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sdIdentity small,.sdEmpty p{color:var(--muted)}
+.sdPane [data-site-slot]{flex:1;background:white;margin:0 1px 1px}
+.sdGrid .sdEmpty{align-items:center;justify-content:safe center;text-align:center;padding:18px;overflow:auto;background:radial-gradient(ellipse at 50% 40%,#8381fd18,transparent 65%)}
+.sdEmpty h2{font-size:19px;margin:0}
+.sdEmpty p{font-size:13px;margin:6px 0 20px}
+.sdEmpty>div{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+@container(max-width:740px){.sdGrid{flex-direction:column}}
+@media(max-width:950px){.sdDesk{height:var(--site-height,calc(100dvh - 215px))}}
